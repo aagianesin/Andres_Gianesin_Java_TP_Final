@@ -2,10 +2,10 @@ public class Main {
     public static void main(String[] args) {
         Escuadron escuadron = new Escuadron("Grupo Tactico 3F", "Comisaria 1a Tres de Febrero");
 
-        Policia p1 = new Policia("Carlos", "Gomez", 1001);
-        Policia p2 = new Policia("Laura", "Martinez", 1002);
-        Policia p3 = new Policia("Diego", "Perez", 1003);
-        Policia p4 = new Policia("Sofia", "Rojas", 1004);
+        Policia p1 = new Policia("Peter", "Parker", 1001);
+        Policia p2 = new Policia("Goku", "Son", 1002);
+        Policia p3 = new Policia("Eddie", "Brock", 1003);
+        Policia p4 = new Policia("Steve", "Rogers", 1004);
 
         escuadron.agregarPolicia(p1);
         escuadron.agregarPolicia(p2);
